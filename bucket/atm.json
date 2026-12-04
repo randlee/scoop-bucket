@@ -1,13 +1,13 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "description": "CLI for local agent team mail workflows",
   "homepage": "https://github.com/randlee/atm-core",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/randlee/atm-core/releases/download/v1.6.1/atm_1.6.1_x86_64-pc-windows-msvc.zip",
-      "hash": "67e6f6256d214242b66a1b2061b37283a8de967082c4a34e53c4089d5493e851",
-      "extract_dir": "atm_1.6.1_x86_64-pc-windows-msvc",
+      "url": "https://github.com/randlee/atm-core/releases/download/v1.7.0/atm_1.7.0_x86_64-pc-windows-msvc.zip",
+      "hash": "bc658794bd0a8a09e4cd073a2a8532bd8f1a54481a9d11007191c8c13691c788",
+      "extract_dir": "atm_1.7.0_x86_64-pc-windows-msvc",
       "bin": "bin/atm.exe"
     }
   }
