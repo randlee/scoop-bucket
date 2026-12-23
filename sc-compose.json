@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.1",
   "description": "Standalone CLI for template composition",
   "homepage": "https://github.com/randlee/sc-compose",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/randlee/sc-compose/releases/download/v1.9.0/sc-compose_1.9.0_x86_64-pc-windows-msvc.zip",
-      "hash": "20349bd3a0618f14601586261fe1b09c05d82642dfb3104bfcca5e51534a8bdd",
-      "extract_dir": "sc-compose_1.9.0_x86_64-pc-windows-msvc",
+      "url": "https://github.com/randlee/sc-compose/releases/download/v1.10.1/sc-compose_1.10.1_x86_64-pc-windows-msvc.zip",
+      "hash": "cef4896433fe352a8348f4c220968f9feb2d4595bc83be1d6054d45d6fabd718",
+      "extract_dir": "sc-compose_1.10.1_x86_64-pc-windows-msvc",
       "bin": "bin/sc-compose.exe"
     }
   }
