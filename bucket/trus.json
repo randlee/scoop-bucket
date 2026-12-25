@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "description": "Versioned type contracts with evidence and release review",
+  "homepage": "https://github.com/randlee/trus",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/randlee/trus/releases/download/v0.1.1/trus_0.1.1_x86_64-pc-windows-msvc.zip",
+      "hash": "8240c4fd1d3c4711e055ebee6176e7f18217527c5e8e3870e508bf69fad66c9e",
+      "extract_dir": "trus_0.1.1_x86_64-pc-windows-msvc",
+      "bin": ["bin/trus.exe","bin/trus-daemon.exe"]
+    }
+  }
+}
