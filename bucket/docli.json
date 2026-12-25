@@ -1,13 +1,13 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Language-agnostic CLI documentation generator: HTML + Markdown from a neutral command-tree JSON",
   "homepage": "https://github.com/randlee/docli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/randlee/docli/releases/download/v0.4.0/docli_0.4.0_x86_64-pc-windows-msvc.zip",
-      "hash": "c584cc4515ef81b0d95e192263888ca3ab3924d9eba11cd9425c752e16d6fcbb",
-      "extract_dir": "docli_0.4.0_x86_64-pc-windows-msvc",
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_x86_64-pc-windows-msvc.zip",
+      "hash": "748cacb4f55e666cdbf4d35c60e79720dbce64ea0a556d531b053919f4c4e916",
+      "extract_dir": "docli_0.5.0_x86_64-pc-windows-msvc",
       "bin": "bin/docli.exe"
     }
   }
