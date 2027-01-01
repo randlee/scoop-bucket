@@ -1,13 +1,13 @@
 {
-  "version": "0.6.4",
+  "version": "0.6.5",
   "description": "TypeSafe decision client (decidr), sitr tree-sitter CLI, workspace crates, and Python bindings for Synaptic Canvas agents",
   "homepage": "https://github.com/randlee/sc-agent",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/randlee/sc-agent/releases/download/v0.6.4/sc-agent_0.6.4_x86_64-pc-windows-msvc.zip",
-      "hash": "4fb76b8a52eddd031c42e006c50ffe27fc4940e3fb7b187f4159825988a3d0b5",
-      "extract_dir": "sc-agent_0.6.4_x86_64-pc-windows-msvc",
+      "url": "https://github.com/randlee/sc-agent/releases/download/v0.6.5/sc-agent_0.6.5_x86_64-pc-windows-msvc.zip",
+      "hash": "f6eee2e40ac90c2597084d5341edf394f911806eab59f83467ef298016f8accc",
+      "extract_dir": "sc-agent_0.6.5_x86_64-pc-windows-msvc",
       "bin": ["bin/decidr.exe","bin/sitr.exe"]
     }
   }
